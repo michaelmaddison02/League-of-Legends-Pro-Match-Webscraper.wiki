@@ -1,1 +1,1 @@
-Welcome to the Database-Systems-Final-Project wiki! This page follows the creation of a database from e-sports datasets.
+Welcome to the Database-Systems-Final-Project Wiki! This page focuses on e-sports datasets and will follow four topics: dataset research, database design, database implementation, and database features/enhancements.
