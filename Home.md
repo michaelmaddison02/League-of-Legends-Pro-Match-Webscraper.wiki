@@ -1,0 +1,1 @@
+Welcome to the Database-Systems-Final-Project wiki! This page follows the creation of a database from e-sports datasets.
