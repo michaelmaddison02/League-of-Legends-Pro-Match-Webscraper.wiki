@@ -1,1 +1,3 @@
-Welcome to the Database-Systems-Final-Project Wiki! This page focuses on e-sports datasets and will follow four topics: dataset research, database design, database implementation, and database features/enhancements.
+Welcome to the Database-Systems-Final-Project Wiki! This page focuses on League of Legends (an e-sport) datasets and will follow four topics: dataset research, database design, database implementation, and database features/enhancements.
+
+Just as people are able to gamble on the outcomes of baseball or football games, the same is true for esports. However, with e-sports being an emerging form of entertainment and a source of gambling, there is not a lot out there that predicts the outcome of certain games, kill rates, and other gamble-able attributes. Although I have no intention of gambling myself, I think it would be interesting to use player, team, and overall game statistics to predict relevant outcomes.
