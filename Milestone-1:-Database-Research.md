@@ -11,3 +11,4 @@ One large form of league-of-legends-based gambling revolves around guessing the 
 * What are the game-stat breakdowns, including the number of kills, for each commonly used champion?
 * What causes changes to the amount of kills player X gets through different games?
 * How does player X's amount of kills change over seasons?
+* What factors are predictive of a high winrate / killrate player?
