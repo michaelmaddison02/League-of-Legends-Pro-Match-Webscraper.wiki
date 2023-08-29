@@ -33,3 +33,12 @@ My program scraped data from a number of matches and complied it into a csv file
 
 # Task 2
 
+At the beginning of the project, I wanted to know about a player's champion affected their stats. While it certainly contributes to their gameplay, my project did not end up incorporating champion data. That leaves the following questions (and some new ones!):
+
+> _What causes changes to the amount of kills player X gets through different games?_
+> 
+> <img width="500" alt="Screenshot 2023-08-29 at 3 16 44 AM" src="https://github.com/michaelmaddison02/Database-Systems-Final-Project/assets/98431357/47e547ea-7952-4ff0-a738-9b27a8fb4cff">
+>
+> From the data, we can see that high level is not always indicative of a high kill rate. Player position and amount of gold are arguably more indicative. 
+
+Reflecting back, I had a great time building the project. After having to restructure my database, I now see how important it is to first look at all data sources and then create a suitable ERD. Moreover, I now see how powerful web scraping can be. Individual match data is not available anywhere but on sites like GOL.gg and Leaguepedia, both of which don't have an api and thus need to be scraped.
