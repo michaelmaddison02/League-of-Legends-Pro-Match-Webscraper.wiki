@@ -1,3 +1,5 @@
+# Task 1 
+
 My database currently contains historical, aggregate data about the League of Legends world competitions. While this data is certainly useful for seeing trends and making predictions, it misses out on professional-level games played in the present. Being able to incorporate information about such matches in real time would improve predictions about player and team stats. So, to enhance my database, I plan to create a web scraper that crawls professional League of Legends game statistics websites and incorporates match data as it appears.
 
 ### Choosing a Game Statistic Website
@@ -25,4 +27,9 @@ While building the selenium-based web crawler was time-consuming, fortunately, I
 * https://www.youtube.com/watch?v=eD3zwru9pIY&t=269s
 * https://www.youtube.com/watch?v=b5jt2bhSeXs
 
-My program scraped data from a number of matches and complied it into a csv file.
+My program scraped data from a number of matches and complied it into a csv file. All such files are visible in the repo. After incorporating this data into the revised Database, this is what the `matches_data` table looked like:
+
+<img width="778" alt="Screenshot 2023-08-29 at 2 58 11 AM" src="https://github.com/michaelmaddison02/Database-Systems-Final-Project/assets/98431357/3ce0ef43-f06e-4421-9db2-f06f1c7d0d9e">
+
+# Task 2
+
